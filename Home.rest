@@ -2,9 +2,9 @@ Welcome to the screen_assembly wiki!
 
 # screen_assembly - last updated on 23rd March 2018
 
-Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
+# Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
 
-Required dependencies:
+## Required dependencies:
 Blast
 Muscle
 common_modules/lab_modules.py (from my Github)
