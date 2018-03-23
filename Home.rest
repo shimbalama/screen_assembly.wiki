@@ -5,8 +5,8 @@ screen_assembly - last updated on 23rd March 2018
 Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
 
 Required dependencies:
-Blast
-Muscle
+Blast,
+Muscle,
 common_modules/lab_modules.py (from my Github)
 
 Optional dependencies:
@@ -21,24 +21,24 @@ Required arguments:
                         many. Must be the same sequence type. Names of files and names of contigs with files will be used.
                         Do not use fullstops ('.') in file names, i.e., use sample_1.fa NOT sample.1.fa
 
-Optional arguments:
+optional arguments:
   -h, --help            show this help message and exit
-  -t THREADS, 
+  -t THREADS, --threads THREADS
                         How many threads to give blast, muscle, raxml etc.
   -r, --raxml           Run raxml, requires alignments. Off by default.
-  -b BOOTSTRAPS, 
+  -b BOOTSTRAPS, --bootstraps BOOTSTRAPS
                         Number of bootstraps for raxml. Default 100.
-  -m RAXML_MODEL, 
+  -m RAXML_MODEL, --raxml_model RAXML_MODEL
                         Model for raxml. Default is GTRGAMMA
-  -z RAXML_EXECUTABLE, 
+  -z RAXML_EXECUTABLE, --raxml_executable RAXML_EXECUTABLE
                         Default is raxmlHPC-PTHREADS-AVX2
   -d, --dNdS            Calculate dNdS. Off by default.
   -a, --aln             Make alignments with muscle. On by default.
   -x, --plots           Make plots. On by default.
-  -pi PERCENT_IDENTITY, 
+  -pi PERCENT_IDENTITY, --percent_identity PERCENT_IDENTITY
                         Percent_identity. Default 80.
-  -pl PERCENT_LENGTH,
-                        Percent_length. Default 80
+  -pl PERCENT_LENGTH, --percent_length PERCENT_LENGTH
+                        Percent_length. Default 80.
   -o, --operon          Seq is operon or kmer, something where stops are
                         expected
                         
