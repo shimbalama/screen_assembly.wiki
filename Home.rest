@@ -1,10 +1,10 @@
 Welcome to the screen_assembly wiki!
 
-# screen_assembly - last updated on 23rd March 2018
+screen_assembly - last updated on 23rd March 2018
 
-# Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
+Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
 
-## Required dependencies:
+Required dependencies:
 Blast
 Muscle
 common_modules/lab_modules.py (from my Github)
@@ -13,6 +13,7 @@ Optional dependencies:
 Raxml
 
 Required arguments:
+
 -q QUERY, --query QUERY
                         Query sequences fasta.
 -i INPUT_FOLDER, --input_folder INPUT_FOLDER
@@ -48,13 +49,20 @@ Output:
   Top level:
 
     blast_out.txt - raw blast output
+
     binary_hits.csv, total_hits.csv and hits_as_percentage.csv are the same thing except one is binary (presence absence), one is a count of hits and one reports the actual percentage of sequence identity of hits (biggest if more than one). Negative results are reported as 0, Ns (excluded due to high level of Ns), stops (excluded due to frame shift) and contigs (excluded due to hitting a contig break). The non zero negative hits are excluded from all plots but this DOES NOT mean they are not there.
+
     *_itol.txt - heatmap presence absence to drop into itol on tree (tree needs same samlpe names as used in contigs)
+    
     sequence_variants.csv - the amount of different sequences for each gene screened.
+
     box_and_carriage_plot1.svg - high level summary of results. Shows carriage of genes and sequence variation between hits.
  
   Per gene folder:
+
     *fa - various fasta files of the gene snipped from contigs
+
     *aln - various alignments
+
     *svg - various plots to show the point of variation 
     
