@@ -37,9 +37,9 @@ General:
                         Make alignments with muscle. On by default.
   -x, --plots           
                         Make plots of AA variants. Requires aln. On by default.
-  -pi, --percent_identity
+  -i, --percent_identity
                         Percent_identity. Default 80.
-  -pl, --percent_length
+  -l, --percent_length
                         Percent_length. Default 80.
   -o, --operon          
                         Seq is operon or kmer, something where stops are
@@ -101,3 +101,8 @@ Per gene folder:
 
     *svg - various plots to show the point of variation 
     
+Gotchas:
+
+    Its often useful to re-run this script a few times to tinker with parameters (like -p, or -i). To save time the script 
+    checks if required files already exist and won't remake them if they do. If you want to start from scratch (recommended 
+    if theres any errors in the first run) its recommended to manually delete all existing files.
