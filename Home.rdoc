@@ -117,6 +117,7 @@ Known issues:
 
     Fixed an issue where if a query had multiple hits and one failed QC then all were reported
     as a fail in the csvs. This  had created a discrepancy between the sequences in the alignments
-    and the csv. However, it remains possible that if there are many hits that some small 
-    discrepancy will occur pertaining to exactly which seq is reported where. Please 
-    investigate multiple hits manually in the various fastas provided.
+    and the csv. However, I wouldn't be surprised if - if there are many multiple hits - that some 
+    small discrepancy will occur pertaining to exactly which seq is reported where. Please advise
+    if you find an example and be sure investigate multiple hits manually in the various fastas 
+    provided.
