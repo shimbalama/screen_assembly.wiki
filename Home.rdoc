@@ -113,6 +113,20 @@ Gotchas:
     convention of the assemblies from different sources is different (some start counting at zero
     and some at one). I have enforced a bioinformatic approach and started counting from zero.
 
+Multiple hits:
+
+    The biggest problem I had in implementing this script was handling multiple hits. Multiple 
+    hits can occur for real biological reasons (gene duplications, homologs and paralogs for 
+    example) and as artefacts of bioinformatic algorithms (poor assemblies, sub optimal 
+    blast hits etc). The choices that were made re handling these were based on the needs of the 
+    lab at the time and won't necessarily suit your needs if you use default parameters.
+    The script picks the 'best' hit (defined as length x % homology) that passes QC (doesn't hit
+    a contig break, have Ns or stops (framshift)) to report and plot. QC can be turned off with -k 
+    (--keep_flagged) and a lot of users might find this the best option, especially if they're
+    just after a summary plot. If you're interested in the knowing about multiple hits or seqs 
+    that fail QC all the details are kept in the various fasta files.
+    
+
 Known issues:
 
     Fixed an issue where if a query had multiple hits and one failed QC then all were reported
