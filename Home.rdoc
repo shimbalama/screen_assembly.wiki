@@ -105,7 +105,8 @@ Gotchas:
     Its often useful to re-run this script a few times to tinker with parameters (like -p, or -i).
     To save time the script checks if required files already exist and won't remake them if they 
     do. If you want to start from scratch (recommended if theres any errors in the first run) its
-    recommended to manually delete all existing files.
+    recommended to manually delete all existing files. If you switch off QC (-k) delete old files
+    and vice versa if you put it back on.
 
     You might notice that some of the contig names I have used are off by a count of one if you 
     compare them to the original assemblies. Don’t panic! This is simply because the naming 
