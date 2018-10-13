@@ -1,6 +1,5 @@
 # Welcome to the screen_assembly wiki!
 
-screen_assembly - last updated on 23rd Sepatember, 2018
 
 Screen a bacterial assemblies (contigs/CDS or proteins) for nucleotide or protein sequences.
 
@@ -10,7 +9,7 @@ Required dependencies:
  common_modules/lab_modules.py (from my Github)
 
 Optional dependencies:
- Raxml,
+ IQtree,
  Clustal Omega
 
 Required arguments:
@@ -30,7 +29,7 @@ General:
   -h, --help            
                         show this help message and exit
   -t --threads
-                        How many threads to give blast, muscle, raxml etc.
+                        How many threads to give blast, muscle, IQtree etc.
   -d, --dNdS            
                         Calculate dNdS. Off by default.
   -a, --aln             
@@ -135,3 +134,5 @@ Known issues:
     small discrepancy will occur pertaining to exactly which seq is reported where. Please advise
     if you find an example and be sure investigate multiple hits manually in the various fastas 
     provided.
+
+    dNdS is very temperamental.
