@@ -137,3 +137,5 @@ Known issues:
     provided.
 
     dNdS is very temperamental.
+
+    Some plots make python crash on some versions of MAC OS. 
