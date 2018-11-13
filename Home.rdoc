@@ -139,3 +139,6 @@ Known issues:
     dNdS is very temperamental.
 
     Some plots make python crash on some versions of MAC OS. 
+
+    'ValueError: bottom cannot be >= top' means the names of your query seqs are too long to 
+    make box plot
