@@ -30,8 +30,6 @@ General:
                         show this help message and exit
   -t --threads
                         How many threads to give blast, muscle, IQtree etc.
-  -d, --dNdS            
-                        Calculate dNdS. Off by default.
   -a, --aln             
                         Make alignments with muscle. On by default.
   -x, --plots           
@@ -44,15 +42,6 @@ General:
                         Seq is operon or kmer, something where stops are
                         expected
 
-RAXML:
-  -r, --raxml           
-                        Run raxml, requires alignments. Off by default.
-  -b, --bootstraps
-                        Number of bootstraps for raxml. Default 100.
-  -m, --raxml_model
-                        Model for raxml. Default is GTRGAMMA
-  -z, --raxml_executable
-                        Default is raxmlHPC-PTHREADS-AVX2
 
 Box and Wisker plot:
    -c, --label_rotation
@@ -142,3 +131,7 @@ Known issues:
 
     'ValueError: bottom cannot be >= top' means the names of your query seqs are too long to 
     make box plot
+
+Examples using provided MGAS assemblies and vaccine antigens:
+
+    screen_assembly3.py -q ../antigen_seqs/antigens.fa -i ../assemblies -t 8 -x -r
