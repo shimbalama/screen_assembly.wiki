@@ -34,9 +34,9 @@ General:
                         Make alignments with muscle. On by default.
   -x, --plots           
                         Make plots of AA variants. Requires aln. On by default.
-  -i, --percent_identity
+  -pi, --percent_identity
                         Percent_identity. Default 80.
-  -l, --percent_length
+  -pl, --percent_length
                         Percent_length. Default 80.
   -o, --operon          
                         Seq is operon or kmer, something where stops are
